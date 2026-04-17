@@ -1,0 +1,29 @@
+====================================================
+         PAPERLESS PRESCRIPTION SYSTEM
+====================================================
+Prescription No : RX-0026-000006
+Date Issued     : 2026-04-04 23:50:01
+Status          : DISPENSED
+----------------------------------------------------
+PATIENT INFORMATION
+  Name          : Alice Johnson
+  Patient Code  : PAT-001
+----------------------------------------------------
+DOCTOR INFORMATION
+  Doctor Name   : Dr. Rajesh Kumar
+----------------------------------------------------
+DIAGNOSIS
+  cold
+----------------------------------------------------
+PRESCRIBED MEDICINES
+  Name                   Dosage       Frequency      Duration     Instructions
+  ────────────────────────────────────────────────────────────────────────────────
+  paracitamol            high         Twice Daily    7 Days       after meal
+----------------------------------------------------
+GENERAL INSTRUCTIONS
+  add some fibers.
+drink more water.
+walk for one hour
+====================================================
+  This is a digitally issued prescription.
+====================================================
